@@ -1,0 +1,6 @@
+flask
+xarray
+netCDF4
+pandas
+sqlalchemy
+psycopg2
